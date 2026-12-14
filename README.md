@@ -1,5 +1,12 @@
 # Out-of-Time-Ordered Echoes in a Quantum-Fractal Tensor Network Framework
 
+## Manuscripts and source preservation · 13 December 2026
+
+The historical editable monograph is present. No corresponding compiled PDF was found in the inspected main tree; different historical PDFs in the broader QFTN archive are not asserted to be an exact build of this TeX.
+
+[PDF and manuscript catalog](MANUSCRIPTS.md) · [Machine-readable inventory](manuscript_inventory_2026-12-13.json). This reconciliation updates custody and navigation; it does not report a fresh scientific or Lean verification.
+
+
 **Author:** Justin Candler  
 **Affiliation:** Nous Enterprises LLC  
 **Date:** January 16, 2026  

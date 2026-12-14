@@ -1,0 +1,26 @@
+{
+  "schema": "research-manuscript-inventory-1",
+  "date": "2026-12-13",
+  "repository": "nousentllc/QFTN-Time-Echo-Dynamics",
+  "baseline_main": "1a23b0c20c8fd39175d87addc65ff54970c1200a",
+  "scope": "The historical editable monograph is present. No corresponding compiled PDF was found in the inspected main tree; different historical PDFs in the broader QFTN archive are not asserted to be an exact build of this TeX.",
+  "entries": [
+    {
+      "branch": "main",
+      "commit": "1a23b0c20c8fd39175d87addc65ff54970c1200a",
+      "path": "OTOC - Time-Reversal Echo Dynamics.tex",
+      "bytes": 143851,
+      "git_blob": "bda3e27c72068699b2cec85c69d3f54aae6f5497",
+      "origin": "existing remote"
+    },
+    {
+      "branch": "main",
+      "commit": "1a23b0c20c8fd39175d87addc65ff54970c1200a",
+      "path": "References.bib",
+      "bytes": 14459,
+      "git_blob": "7e4efb0255cca13da2662eb34a061e89dc734342",
+      "origin": "existing remote"
+    }
+  ],
+  "new_scientific_verification": false
+}
