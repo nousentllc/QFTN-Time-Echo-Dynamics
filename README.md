@@ -1,5 +1,33 @@
 # Out-of-Time-Ordered Echoes in a Quantum-Fractal Tensor Network Framework
 
+## Research guide
+
+Reviewed 23 December 2026 · [Source revision 0ddfcb658](https://github.com/nousentllc/QFTN-Time-Echo-Dynamics/tree/0ddfcb65885d3c6d8e22a92aa6f7eaea94a832b6)
+
+### Manuscript and publication
+
+[QFTN time-echo dynamics](OTOC%20-%20Time-Reversal%20Echo%20Dynamics.tex) is available as manuscript source. The [catalog](MANUSCRIPTS.md) records the gap in compiled coverage.
+
+### Findings and implications
+
+The study asks whether higher-order echo measurements can distinguish changes in effective dimension across scales.
+
+### Verification and Lean coverage
+
+The argument maps published observables to a proposed model. This repository contains no Lean proof files.
+
+### Negative results and counterexamples
+
+Time-reversal interference can arise without the hypothesized self-similarity.
+
+### Open questions
+
+Which scale dependence would reject the hypothesis under matched noise and system size?
+
+### Versions and reproduction
+
+Compare the echo definition with the proposed scaling law and record which parameters come from an external experiment. [Recorded file identities](manuscript_inventory_2026-12-13.json)
+
 ## Manuscripts and source preservation · 13 December 2026
 
 The historical editable monograph is present. No corresponding compiled PDF was found in the inspected main tree; different historical PDFs in the broader QFTN archive are not asserted to be an exact build of this TeX.
@@ -12,7 +40,7 @@ The historical editable monograph is present. No corresponding compiled PDF was 
 **Date:** January 16, 2026  
 **License:** Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY-NC-SA 4.0)
 
-This repository contains the full LaTeX source and compiled PDF of the theoretical monograph:
+This repository contains the LaTeX source of the theoretical monograph:
 
 > **Out-of-Time-Ordered Echoes in a Quantum-Fractal Tensor Network Framework**  
 > Integrating Theory with Google’s OTOC(2) Experiments
@@ -33,9 +61,7 @@ The framework offers testable predictions for higher-order OTOC measurements, Be
 ## Repository Contents
 
 - `OTOC - Time-Reversal Echo Dynamics.tex` — Complete LaTeX source (main document)
-- `references.bib` — Full BibTeX bibliography (APA/numbers style compatible)
-- `main.pdf` — Compiled PDF (latest version)
-- `preamble.tex` — Extracted custom preamble (macros, fonts, geometry, etc.) for reuse
+- [References.bib](References.bib) contains the bibliography.
 
 ## How to Compile
 
@@ -66,4 +92,3 @@ month        = {January},
 note         = {Draft monograph, January 16, 2026},
 url          = {https://github.com/NousEntLLC/qftn-otoc-echoes}
 }
-
